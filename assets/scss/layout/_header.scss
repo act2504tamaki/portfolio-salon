@@ -1,0 +1,68 @@
+@use "../global/" as *;
+
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding-top: 30px;
+  .section_inner {
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      @media screen and (max-width: 769px) {
+        gap: 15px;
+      }
+      a {
+        img {
+        }
+      }
+      .cta_kv {
+        width: 420px;
+        border-radius: 100px;
+        border: solid 1px #fff;
+        @media screen and (max-width: 769px) {
+          width: 300px;
+        }
+        &__wrapper {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 30px;
+          width: 87%;
+          margin: 0 auto;
+          padding-top: 13px;
+          padding-bottom: 13px;
+          @media screen and (max-width: 769px) {
+            padding-top: 6px;
+            padding-bottom: 6px;
+            gap: 8px;
+          }
+          &--01 {
+            font-size: 17px;
+            background-color: #fff;
+            border-radius: 100px;
+            color: $color-01;
+            width: 84px;
+            text-align: center;
+            padding: 5px 0;
+            @media screen and (max-width: 769px) {
+              font-size: 14px;
+              padding: 6px 0;
+            }
+          }
+          &--02 {
+            flex: 1;
+            font-size: 20px;
+            color: #fff;
+            @media screen and (max-width: 769px) {
+              font-size: 14px;
+              text-align: center;
+            }
+          }
+        }
+      }
+    }
+  }
+}

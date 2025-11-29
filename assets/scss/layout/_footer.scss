@@ -1,0 +1,27 @@
+@use "../global/" as *;
+
+footer {
+  background-color: #686563;
+  padding: 25px 0;
+  display: flex;
+  flex-direction: column;
+  @media screen and (max-width: 769px) {
+    padding: 10px 0;
+  }
+  i {
+    text-align: center;
+    img {
+      transform: scale(0.7);
+    }
+  }
+  small {
+    text-align: center;
+    color: #fff;
+    font-size: 13px;
+    margin-top: 3px;
+    @media screen and (max-width: 769px) {
+      font-size: 10px;
+      margin-top: 0px;
+    }
+  }
+}

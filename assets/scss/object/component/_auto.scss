@@ -1,0 +1,31 @@
+.c-loop {
+  margin-top: 30px;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  &__inner {
+    display: flex;
+    width: fit-content;
+    animation: marquee 25s linear infinite;
+    &--tex {
+      font-size: 100px;
+      color: #f5edea;
+      font-family: "Poppins", sans-serif;
+      padding: 0 50px;
+      flex-shrink: 0;
+      @media screen and (max-width: 769px) {
+        font-size: 60px;
+        padding: 0 30px;
+      }
+    }
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

@@ -1,0 +1,75 @@
+.c-description {
+  &:not(:first-of-type) {
+    margin-top: 50px;
+  }
+  &__head {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    i {
+      img {
+        @media screen and (max-width: 769px) {
+          width: 55px;
+        }
+      }
+    }
+    h2 {
+      font-size: 32px;
+      @media screen and (max-width: 769px) {
+        font-size: 22px;
+      }
+      span {
+        font-size: 28px;
+        @media screen and (max-width: 769px) {
+          font-size: 18px;
+        }
+      }
+    }
+  }
+  &__detail {
+    display: flex;
+    @media screen and (max-width: 769px) {
+      flex-direction: column;
+    }
+    img {
+      width: 50%;
+      @media screen and (max-width: 769px) {
+        width: 100%;
+      }
+    }
+    &--inner {
+      flex: 1;
+      background-color: #978177;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      @media screen and (max-width: 769px) {
+        padding: 15px 0;
+      }
+      p {
+        font-size: 15px;
+        font-family: "Zen Kaku Gothic New", sans-serif;
+        line-height: 1.8;
+        width: 85%;
+        margin: 0 auto;
+        color: #fff;
+        @media screen and (max-width: 769px) {
+          font-size: 13px;
+        }
+        &:not(:first-of-type) {
+          margin-top: 30px;
+          @media screen and (max-width: 769px) {
+            margin-top: 10px;
+          }
+        }
+      }
+    }
+    .bg {
+      background-color: #fcf7f5;
+      p {
+        color: #978177;
+      }
+    }
+  }
+}

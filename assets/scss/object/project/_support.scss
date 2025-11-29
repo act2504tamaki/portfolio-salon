@@ -1,0 +1,103 @@
+@use "../../global/" as *;
+
+.p-support {
+  background-color: #fcf7f5;
+  margin-top: 100px;
+  padding-top: 60px;
+  padding-bottom: 100px;
+  @media screen and (max-width: 769px) {
+    padding: 40px 0 60px;
+    margin-top: 60px;
+  }
+  .section_inner02 {
+    h2 {
+      text-align: center;
+      font-size: 32px;
+      @media screen and (max-width: 769px) {
+        font-size: 24px;
+      }
+    }
+    .support_wrapper {
+      display: flex;
+      @media screen and (max-width: 769px) {
+        flex-direction: column;
+      }
+      &:first-of-type {
+        margin-top: 40px;
+      }
+      &:not(:first-of-type) {
+        margin-top: 35px;
+      }
+      &--text {
+        flex: 1;
+        display: flex;
+        justify-content: space-around;
+        background-color: $color-01;
+        color: #fff;
+        @media screen and (max-width: 769px) {
+          padding: 15px 0;
+        }
+        &__container {
+          width: 83%;
+          display: flex;
+          @media screen and (max-width: 769px) {
+            gap: 15px;
+          }
+          &--num {
+            display: inline-block;
+            position: relative;
+            top: 30px;
+            width: 23%;
+            font-size: 70px;
+            font-family: "Poppins", sans-serif;
+            -webkit-text-stroke: 1.5px #fff; // 白い縁取り（太さ2px）
+            color: transparent;
+            @media screen and (max-width: 769px) {
+              font-size: 50px;
+              top: -15px;
+            }
+          }
+          &--inner {
+            position: relative;
+            top: 79px;
+            flex: 1;
+            @media screen and (max-width: 769px) {
+              top: 0px;
+            }
+            h3 {
+              font-size: 26px;
+              margin-bottom: 25px;
+              @media screen and (max-width: 769px) {
+                font-size: 22px;
+                margin-bottom: 10px;
+              }
+            }
+            p {
+              font-family: "Zen Kaku Gothic New", sans-serif;
+              @media screen and (max-width: 769px) {
+                font-size: 13px;
+              }
+              &:not(:first-of-type) {
+                margin-top: 20px;
+                @media screen and (max-width: 769px) {
+                  margin-top: 10px;
+                }
+              }
+            }
+          }
+        }
+      }
+      img {
+        width: 50%;
+        @media screen and (max-width: 769px) {
+          width: 100%;
+        }
+      }
+    }
+    .reverse {
+      @media screen and (max-width: 769px) {
+        flex-direction: column-reverse;
+      }
+    }
+  }
+}

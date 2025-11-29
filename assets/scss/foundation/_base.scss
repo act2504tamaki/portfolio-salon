@@ -1,0 +1,57 @@
+@use "../global/" as *;
+
+body {
+  font-family: "Kosugi Maru", "Zen Kaku Gothic New", "Cormorant Garamond", sans-serif, serif;
+  line-height: 1.6;
+  color: $color-01;
+  font-size: 14px;
+}
+
+.section_inner {
+  width: 94%;
+  margin: 0 auto;
+}
+
+.section_inner02 {
+  width: 89%;
+  margin: 0 auto;
+}
+
+.section_inner03 {
+  width: 83%;
+  margin: 0 auto;
+}
+
+.sp_inner03 {
+  @media screen and (max-width: 769px) {
+    width: 90%;
+  }
+}
+
+.section_inner04 {
+  width: 68%;
+  margin: 0 auto;
+}
+
+.sp_inner04 {
+  @media screen and (max-width: 769px) {
+    width: 90%;
+  }
+}
+
+.section {
+  padding-top: 100px;
+  @media screen and (max-width: 769px) {
+    padding-top: 60px;
+  }
+}
+
+img {
+  vertical-align: top;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+}

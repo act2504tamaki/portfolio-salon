@@ -1,0 +1,118 @@
+.p-introduce {
+  .section_inner03 {
+    .p-introduce__wrapper {
+      font-size: 18px;
+      display: flex;
+      gap: 100px;
+      @media screen and (max-width: 769px) {
+        flex-direction: column;
+        font-size: 16px;
+        gap: 40px;
+      }
+      &--item {
+        padding-bottom: 40px;
+        width: 100%;
+        border: #ae968b solid 2px;
+        h2 {
+          font-size: 24px;
+          color: #fff;
+          background-color: #ae968b;
+          padding: 20px 0;
+          display: flex;
+          gap: 15px;
+          align-items: center;
+          justify-content: center;
+          @media screen and (max-width: 769px) {
+            font-size: 20px;
+          }
+          img {
+          }
+          p {
+            @media screen and (max-width: 769px) {
+              text-align: center;
+            }
+          }
+        }
+        .bg-another {
+          background-color: #978177;
+        }
+        &__inner {
+          font-family: "Zen Kaku Gothic New", sans-serif, serif;
+          color: #333;
+          width: 86%;
+          margin: 0 auto;
+          h3 {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 22px;
+            background-color: #ae968b;
+            padding: 5px 0;
+            color: #fff;
+            @media screen and (max-width: 769px) {
+              font-size: 18px;
+            }
+          }
+          ul {
+            li {
+              padding-bottom: 5px;
+              &:not(:first-of-type) {
+                padding-top: 10px;
+              }
+              &:not(:last-of-type) {
+                border-bottom: #ae968b 1px dashed;
+              }
+              .container {
+                display: flex;
+                justify-content: space-between;
+                margin: 0 auto;
+                width: 83%;
+                .red_tex {
+                  color: #e70a09;
+                  font-weight: bold;
+                  position: relative;
+                  &::after {
+                    content: "";
+                    display: block;
+                    background-image: url("../images/campaign-tag.png");
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                    width: 260px;
+                    height: 50px;
+                    position: absolute;
+                    bottom: 35px;
+                    left: -80px;
+                    @media screen and (max-width: 769px) {
+                      width: 210px;
+                      bottom: 25px;
+                      left: -75px;
+                    }
+                  }
+                }
+              }
+            }
+          }
+          .price-total {
+            border-top: solid 2px #978177;
+            &__inner {
+              width: 83%;
+              margin: 0 auto;
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              .num-big {
+                color: #ae968b;
+                font-weight: bold;
+                span {
+                  font-size: 30px;
+                }
+              }
+            }
+          }
+        }
+      }
+      .border-another {
+        border: #978177 solid 2px;
+      }
+    }
+  }
+}

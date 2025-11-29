@@ -1,0 +1,119 @@
+.c-midkv {
+  position: relative;
+  &__wrapper {
+    position: relative;
+    @media screen and (max-width: 769px) {
+      height: 250px;
+    }
+    img {
+      display: block;
+      width: 100%;
+      @media screen and (max-width: 769px) {
+        height: 100%;
+      }
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(51, 51, 51, 0.4);
+    }
+  }
+  &__text {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    width: 31%;
+    height: 45%;
+    background-color: #fff;
+    color: #978177;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    @media screen and (max-width: 769px) {
+      width: 60%;
+      height: 55%;
+      top: 60%;
+    }
+    // 額縁の枠線を追加
+    &::after {
+      content: "";
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      border: 1px solid #978177;
+      z-index: 10;
+      @media screen and (max-width: 769px) {
+        top: 7px;
+        left: 7px;
+        right: 7px;
+        bottom: 7px;
+      }
+    }
+    &--01 {
+      font-size: 1.2vw;
+      @media screen and (max-width: 769px) {
+        font-size: 14px;
+      }
+    }
+    &--02 {
+      margin-top: 20px;
+      font-size: 1.95vw;
+      @media screen and (max-width: 769px) {
+        font-size: 18px;
+        margin-top: 10px;
+      }
+      span {
+        font-size: 1.65vw;
+        @media screen and (max-width: 769px) {
+          font-size: 14px;
+        }
+      }
+    }
+    &--03 {
+      font-size: 1.95vw;
+      @media screen and (max-width: 769px) {
+        font-size: 18px;
+      }
+    }
+    &--04 {
+      width: 60%;
+      margin: 20px auto 0;
+      text-align: left;
+      font-size: 1.2vw;
+      @media screen and (max-width: 769px) {
+        font-size: 12px;
+        margin: 5px auto 0;
+        width: 75%;
+      }
+    }
+  }
+  .arrow {
+    &::before {
+      content: "";
+      background-image: url("../images/training_arrow.png");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      position: absolute;
+      bottom: -40%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 6vw;
+      height: 6vw;
+      @media screen and (max-width: 769px) {
+        width: 50px;
+        height: 50px;
+        bottom: -110px;
+      }
+    }
+  }
+}
